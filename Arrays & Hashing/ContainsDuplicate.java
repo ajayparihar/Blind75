@@ -1,4 +1,7 @@
 
+import java.util.*;
+
+
 class Solution {
 
     public boolean hasDuplicate(int[] nums) {
